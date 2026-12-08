@@ -28,9 +28,9 @@ Exit codes: `0` = no IP flagged, `2` = at least one IP flagged, `1` = file not f
 
 ## Why I built this
 
-I do production GKE support work, and in October 2026 I worked for Mercor as an AI Generalist — creating research questions, answers, and evaluation materials to train LLMs. Day-to-day support work is mostly log work: read a log, find the pattern, decide what matters, and explain it.
+I do production GKE support work, and in October 2026 I worked as an AI Generalist — creating research questions, answers, and evaluation materials to train LLMs. Day-to-day support work is mostly log work: read a log, find the pattern, decide what matters, and explain it.
 
-This is Module 2 of my Python interview prep (strings, files, and log parsing), turned into a runnable tool. Same skill as the [k8s-yaml-evaluator](https://github.com/miifeanyi/k8s-yaml-evaluator) — structured reasoning over messy text — applied to detection instead of YAML.
+This is Module 2 of my Python study (strings, files, and log parsing), turned into a runnable tool. Same skill as the [k8s-yaml-evaluator](https://github.com/miifeanyi/k8s-yaml-evaluator) — structured reasoning over messy text — applied to detection instead of YAML.
 
 No real logs, credentials, or client data in here — the sample log is invented, using TEST-NET documentation IPs (`203.0.113.x`, `198.51.100.x`, `192.0.2.x`).
 
